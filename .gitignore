@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+.env
+venv/
+.venv/
+node_modules/
+dist/
+
+# Local runtime output
+*.log
+/frontend/dist/
+
