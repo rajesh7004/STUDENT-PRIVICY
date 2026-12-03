@@ -1,4 +1,4 @@
-# Privacy Preserving University Analysis
+﻿# STUDENT-PRIVICY: Privacy Preserving University Analysis
 
 A full-stack university analytics demo built with FastAPI, SQLAlchemy, SQLite, and React. Seed records are generated with Faker; no real student data is included. See the synopsis pipeline section below for the ML engine.
 
@@ -112,3 +112,4 @@ Screenshot area for the login and role dashboards.
 ## Verification
 
 From `backend`, run `python -m pytest -q`. From `frontend`, run `npm run build`.
+
